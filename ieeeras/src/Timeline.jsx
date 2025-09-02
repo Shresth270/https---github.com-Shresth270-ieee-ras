@@ -1,18 +1,15 @@
-// src/Timeline.jsx
+
 
 import React from 'react';
 import "./index.css";
 
 const Timeline = () => {
-  // Remove the extra div and parentheses
   return (
     <div className="min-h-screen w-full flex flex-col items-center justify-center gap-10 p-4 bg-gradient-to-br from-black via-red-900 to-red-500 text-white">
       <h1 className="text-5xl font-bold tracking-widest text-center">TIMELINE</h1>
 
-      {/* Main container for the responsive timeline */}
       <div className="flex flex-col md:flex-row md:gap-8 items-center md:items-start">
 
-        {/* --- DAY 1 --- */}
         <div className="flex md:flex-col items-center gap-4 md:gap-2">
           <div className="w-48 text-right md:text-center text-lg font-semibold">
             26 September (Day 1)
@@ -28,7 +25,7 @@ const Timeline = () => {
           </div>
         </div>
 
-        {/* --- DAY 2 --- */}
+
         <div className="h-10 md:hidden"></div>
         <div className="flex md:flex-col items-center gap-4 md:gap-2">
           <div className="w-48 text-right md:text-center text-lg font-semibold">
